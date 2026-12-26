@@ -48,7 +48,14 @@ npm run build               # compila o frontend para dist/
 npm start                   # http://localhost:8787  (API + site)
 ```
 
-No Windows, basta dar dois cliques em `INICIAR.cmd`.
+### Windows (um clique)
+
+| Arquivo | O que faz |
+|---|---|
+| `INSTALAR.cmd` | Instala as dependências, compila e cria 3 atalhos na Área de Trabalho. Rode uma vez. |
+| `INICIAR.cmd` — atalho **MORAA GO** | Liga o servidor (se preciso) e abre `http://localhost:8787`. |
+| `CELULAR.cmd` — atalho **MORAA GO - Abrir no celular** | Liga o servidor e abre um endereço HTTPS temporário e público (túnel Cloudflare) para o celular. Fechar a janela tira do ar. |
+| `PARAR.cmd` — atalho **MORAA GO - Desligar** | Desliga o servidor e o túnel. |
 
 Desenvolvimento com recarga automática: `npm run dev` (site em http://localhost:5173, API em :8787).
 

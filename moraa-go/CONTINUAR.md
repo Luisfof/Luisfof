@@ -6,6 +6,9 @@ Ao receber **"CONTINUAR MORAA GO"**: leia este arquivo, `PROGRESSO.md` e `TESTES
 Todas as fases (0–9) concluídas e enviadas ao GitHub: repositório `Luisfof/Luisfof`, branch `claude/moraa-go-real-estate-3j7uut`, pasta `moraa-go/`.
 Cópia no computador MARTINS: `C:\Users\LUIS\Desktop\MORAA_GO_SIGNATURE\moraa-go` (a versão antiga em `MORAA_GO_CODEx` está intacta).
 
+## Pendência no MARTINS
+Rodar `INSTALAR.cmd` na pasta do projeto (após `git pull`) para criar os atalhos da Área de Trabalho. O Desktop Commander estava desconectado em 26/12/2026, então isso não pôde ser feito remotamente. O servidor e o túnel abertos em 13/11 (PIDs 19928 e 17160) devem ser encerrados com `PARAR.cmd` se ainda estiverem ativos.
+
 ## Retomar o ambiente
 ```bash
 cd moraa-go && npm install && npm run build && npm test && npm run test:e2e

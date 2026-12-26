@@ -25,3 +25,9 @@ Com a URL HTTPS:
 
 ## O que foi preparado para o S20 FE (360 px de largura)
 Layout mobile-first testado a 360 px; alvos de toque ≥ 44 px; campos com 16 px (sem zoom ao focar); teclados corretos (numérico, e-mail, telefone); `viewport-fit=cover` e áreas seguras; barra de contato fixa no detalhe; filtros em folha inferior; menu em tela cheia; imagens responsivas (`srcset`) e carregamento tardio; sem rolagem horizontal (verificado por teste automatizado).
+
+## Atalho pronto no Windows
+Depois de rodar `INSTALAR.cmd`, o atalho **MORAA GO - Abrir no celular** faz o passo 3 sozinho: liga o servidor, abre o túnel e mostra o endereço `https://….trycloudflare.com`. Abra-o no navegador do celular e use "Instalar app".
+
+## APK de demonstração
+`android/build-apk.sh <URL https>` gera um APK que apenas abre a plataforma no endereço informado. Como o endereço do túnel muda a cada abertura, um APK gerado para um túnel deixa de funcionar quando ele é fechado. O APK só passa a ser estável com hospedagem em endereço fixo; até lá, prefira instalar pelo navegador (PWA).
